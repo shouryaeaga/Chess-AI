@@ -1,0 +1,20 @@
+# dataset.yaml
+path: data
+train: images
+val: images
+format: coco
+labels: classes.txt
+
+names:
+  0: Black Bishop
+  1: Black King
+  2: Black Knight
+  3: Black Pawn
+  4: Black Queen
+  5: Black Rook
+  6: White Bishop
+  7: White King
+  8: White Knight
+  9: White Pawn
+  10: White Queen
+  11: White Rook
