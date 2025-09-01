@@ -1,0 +1,8 @@
+test.jpg
+lowest_x, lowest_y, max_x, max_y = 445,900, 2450, 2950
+
+test1.jpg
+lowest_x, lowest_y, max_x, max_y = 280,800, 2700, 3200
+
+test2.jpg
+lowest_x, lowest_y, max_x, max_y = 400,900, 2750, 3200
