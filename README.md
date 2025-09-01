@@ -6,7 +6,8 @@ It uses:
 - YOLOv11 (medium) for object detection
 - Pre-defined board coordinates for mapping pieces to squares
 
-I also experimented with automatic corner detection via OpenCV, but inaccuracies caused misplaced pieces, so pre-made coordinates are currently used.
+I also experimented with automatic corner detection via OpenCV, but inaccuracies caused misplaced pieces, so pre-made coordinates are currently used which are stored in sizes.txt
+
 
 ---
 
